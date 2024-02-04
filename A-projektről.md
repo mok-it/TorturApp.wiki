@@ -7,7 +7,7 @@ Az alkalmazás elindítása után a felhasználó el tud indítani egy új tort�
 - tábor helyszíne, időpontja
 - versenyző csapatok korcsoportja
 - blokkok, feladatok száma, blokkos/egyesével adogatós
-- csapatok továbbengedése (50% / 50%+1 / manuális tovább engedés)
+- csapatok továbbengedése (50% / 50%+1 / manuális továbbengedés)
 - feladatok megoldásai
 - csapatok (tagok)
 
@@ -20,7 +20,7 @@ Ezen adatok beállítása után vagy abban az esetben, ha a felhasználó a tort
 - Tortúra lezárása
 
 ## Technikai információk
-A tortúra szoftvere a következőkbőől épül fel:
+A tortúra szoftvere a következőkből épül fel:
 - main
   - logic : backend, a logikát, osztályokat tartalmazza
   - view : egyszerű UI, mely megjeleníti a szükséges dolgokat
@@ -34,3 +34,5 @@ A tortúra szoftvere a következőkbőől épül fel:
 [The logic of the Tortura](https://drive.google.com/file/d/1aXhBN88J-ugiK_qK2IqJsWRX9foEMZdu/view?usp=sharing)
 
 [The new Tortura plan](https://drive.google.com/file/d/1VqcsswOjJuzkHIWenGAptKsMrkVCYopR/view?usp=sharing)
+
+[Tortúra struktúrája a reform után](https://docs.google.com/document/d/1hO_UjKdmaNBK6uB2TjssZRdhRITeJuK2kjCeBK2T0O0/edit#heading=h.lnw5hakcpvwk)
