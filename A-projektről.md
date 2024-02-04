@@ -10,6 +10,8 @@ Az alkalmazás elindítása után a felhasználó el tud indítani egy új tort�
 - csapatok továbbengedése (50% / 50%+1 / manuális tovább engedés)
 - feladatok megoldásai
 - csapatok (tagok)
+
+
 Ezen adatok beállítása után vagy abban az esetben, ha a felhasználó a tortúra folytatására kattintott, a tortúra elkezdődik. A felhasználónak az alábbi funkciókat kell tudnia elérnie:
 - Megoldás beadása
 - Tabella/pontszámok
@@ -20,14 +22,14 @@ Ezen adatok beállítása után vagy abban az esetben, ha a felhasználó a tort
 ## Technikai információk
 A tortúra szoftvere a következőkbőől épül fel:
 - main
-- - logic : backend, a logikát, osztályokat tartalmazza
-- - view : egyszerű UI, mely megjeleníti a szükséges dolgokat
-- - - stylesheet : tartalmazza a stílust, melyet az egész view-ra ráhúzva szép, rendezett felületet kapunk
-- - api : a view és a logic között helyezkedik el, kettő közötti kommunikációt valósítja meg
-- - docs : a tortúra során keletkező adatokat tárolja
+  - logic : backend, a logikát, osztályokat tartalmazza
+  - view : egyszerű UI, mely megjeleníti a szükséges dolgokat
+    - stylesheet : tartalmazza a stílust, melyet az egész view-ra ráhúzva szép, rendezett felületet kapunk
+  - api : a view és a logic között helyezkedik el, kettő közötti kommunikációt valósítja meg
+  - docs : a tortúra során keletkező adatokat tárolja
 - test
-- - unittests : a backend unit tesztjeit tartalmazza
-- - e2e : összetettebb, end to end teszteket tartalmaz
+  - unittests : a backend unit tesztjeit tartalmazza
+  - e2e : összetettebb, end to end teszteket tartalmaz
 
 [The logic of the Tortura](https://drive.google.com/file/d/1aXhBN88J-ugiK_qK2IqJsWRX9foEMZdu/view?usp=sharing)
 
